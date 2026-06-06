@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.pestcontrolsoho.co.uk/sitemap.xml
