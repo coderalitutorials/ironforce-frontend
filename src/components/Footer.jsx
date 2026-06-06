@@ -530,7 +530,7 @@ const Footer = () => {
 
           <p className="text-gray-300 text-sm leading-relaxed max-w-xs">
             Professional and reliable pest control solutions tailored for homes
-            and businesses across Morden and surrounding areas.
+            and businesses across soho and surrounding areas.
           </p>
         </motion.div>
 
