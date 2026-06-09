@@ -646,7 +646,7 @@ const Contact = () => {
                   <span className="text-[10px] bg-[#EE6002]/10 border border-[#EE6002]/30 text-[#EE6002] px-2 py-0.5 rounded font-black tracking-wider uppercase">Verified Listing</span>
                   <span className="text-[#EE6002] text-xs">★★★★★</span>
                 </div>
-                <h4 className="text-base font-bold text-white">SafeSphere Google Profile</h4>
+                <h4 className="text-base font-bold text-white">IronForce Services Google Profile</h4>
                 <a href="https://maps.app.goo.gl/DUf2JQpZu2PNZ4EC6?g_st=ic" target="_blank" rel="noopener noreferrer" className="text-xs font-bold text-[#EE6002] hover:underline inline-flex items-center gap-1 justify-center sm:justify-start">
                   Explore Profile <span>→</span>
                 </a>
